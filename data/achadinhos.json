@@ -1,6 +1,55 @@
 {
  "achadinhos": [
   {
+   "id": "ach-moda",
+   "titulo": "Looks da ceia e do réveillon",
+   "postado": "2026-11-29T09:20-03:00",
+   "itens": [
+    {
+     "nome": "Vestido Vermelho Natal",
+     "link": "https://s.shopee.com.br/gS0an96bv",
+     "imagem": "capas/ach-moda-1.jpg",
+     "nicho": "natal",
+     "itemId": "1"
+    },
+    {
+     "nome": "Macacão Feminino de Alfaiataria",
+     "link": "https://s.shopee.com.br/40iSfjxGvY",
+     "imagem": "capas/ach-moda-2.jpg",
+     "nicho": "natal",
+     "itemId": "2"
+    },
+    {
+     "nome": "Conjunto Feminino Plus Size",
+     "link": "https://s.shopee.com.br/2VtetzZ8Mt",
+     "imagem": "capas/ach-moda-3.jpg",
+     "nicho": "natal",
+     "itemId": "3"
+    },
+    {
+     "nome": "Vestido Macaquinho Feminino",
+     "link": "https://s.shopee.com.br/3VmC5Vm8Y7",
+     "imagem": "capas/ach-moda-4.jpg",
+     "nicho": "natal",
+     "itemId": "4"
+    },
+    {
+     "nome": "Conjunto Natal Social Chique",
+     "link": "https://s.shopee.com.br/4Vej9xUwDL",
+     "imagem": "capas/ach-moda-5.jpg",
+     "nicho": "natal",
+     "itemId": "5"
+    },
+    {
+     "nome": "VESTIDO LONGO COM FENDA",
+     "link": "https://s.shopee.com.br/LpANNOxAe",
+     "imagem": "capas/ach-moda-6.jpg",
+     "nicho": "natal",
+     "itemId": "6"
+    }
+   ]
+  },
+  {
    "id": "ach-ferr",
    "titulo": "Ela reclama, você conserta!",
    "postado": "2026-11-28T10:00-03:00",
