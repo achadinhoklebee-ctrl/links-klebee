@@ -1433,6 +1433,55 @@
      "itemId": "6"
     }
    ]
+  },
+  {
+   "id": "ach-pat",
+   "titulo": "Seis achados para ficar bem com a patroa",
+   "postado": "2026-12-01T18:00-03:00",
+   "itens": [
+    {
+     "nome": "Espelho de Maquiagem Triplo com LED",
+     "link": "https://s.shopee.com.br/6q2fQ55Qpq",
+     "imagem": "capas/ach-pat-1.jpg",
+     "nicho": "natal",
+     "itemId": "1"
+    },
+    {
+     "nome": "Porta Joia Acrílico Luxo",
+     "link": "https://s.shopee.com.br/9Kk0PAWC1m",
+     "imagem": "capas/ach-pat-2.jpg",
+     "nicho": "natal",
+     "itemId": "2"
+    },
+    {
+     "nome": "Kit Bolsa Feminina",
+     "link": "https://s.shopee.com.br/7AfVqIllbM",
+     "imagem": "capas/ach-pat-3.jpg",
+     "nicho": "natal",
+     "itemId": "3"
+    },
+    {
+     "nome": "Sandália Tratorada Moleca",
+     "link": "https://s.shopee.com.br/AUvy5Thg2F",
+     "imagem": "capas/ach-pat-4.jpg",
+     "nicho": "natal",
+     "itemId": "4"
+    },
+    {
+     "nome": "Relógio Inteligente com Alexa Integrada",
+     "link": "https://s.shopee.com.br/114sTdpugy",
+     "imagem": "capas/ach-pat-5.jpg",
+     "nicho": "natal",
+     "itemId": "5"
+    },
+    {
+     "nome": "Depilador a Laser 8 Níveis",
+     "link": "https://s.shopee.com.br/2VtgMP9zZA",
+     "imagem": "capas/ach-pat-6.jpg",
+     "nicho": "natal",
+     "itemId": "6"
+    }
+   ]
   }
  ]
 }
