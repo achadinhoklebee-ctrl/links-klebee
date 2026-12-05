@@ -1,12 +1,61 @@
 {
  "achadinhos": [
   {
+   "id": "ach-vermelho",
+   "titulo": "Quer fazer bonito no Natal sem ficar no vermelho?",
+   "postado": "2026-12-04T21:30-03:00",
+   "itens": [
+    {
+     "nome": "Luminária Retrô de Mesa LED",
+     "link": "https://s.shopee.com.br/qlZhfkTvc",
+     "imagem": "capas/ach-vermelho-1.jpg",
+     "nicho": "natal",
+     "itemId": "1"
+    },
+    {
+     "nome": "Mini Caixa de Som com LED",
+     "link": "https://s.shopee.com.br/1BOQ6bnqrw",
+     "imagem": "capas/ach-vermelho-2.jpg",
+     "nicho": "natal",
+     "itemId": "2"
+    },
+    {
+     "nome": "Kit Dupla Renovadores Faciais Kokeshi",
+     "link": "https://s.shopee.com.br/2VtniD2UZz",
+     "imagem": "capas/ach-vermelho-3.jpg",
+     "nicho": "natal",
+     "itemId": "3"
+    },
+    {
+     "nome": "Papa Bolinhas Recarregável",
+     "link": "https://s.shopee.com.br/20xX81htbh",
+     "imagem": "capas/ach-vermelho-4.jpg",
+     "nicho": "natal",
+     "itemId": "4"
+    },
+    {
+     "nome": "Cadeira Dobrável com Porta-Copos",
+     "link": "https://s.shopee.com.br/7pvK5RUa0L",
+     "imagem": "capas/ach-vermelho-5.jpg",
+     "nicho": "natal",
+     "itemId": "5"
+    },
+    {
+     "nome": "Umidificador de Ar e Difusor Automático",
+     "link": "https://s.shopee.com.br/70MD6eWuJv",
+     "imagem": "capas/ach-vermelho-6.jpg",
+     "nicho": "natal",
+     "itemId": "6"
+    }
+   ]
+  },
+  {
    "id": "avulso-fone-ia",
    "titulo": "Fone de ouvido TWS com tradução por IA",
    "itens": [
     {
      "nome": "Fone de ouvido TWS com tradução por IA",
-     "link": "https://s.shopee.com.br/4LLRtchVwe",
+     "link": "https://s.shopee.com.br/W8izvpWck",
      "imagem": "",
      "nicho": "tecnologia",
      "itemId": "0"
