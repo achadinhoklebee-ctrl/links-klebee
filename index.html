@@ -53,7 +53,7 @@ function lista(its,alvo){its.forEach((it,i)=>{const x=el(itemHTML(it,i));x.query
 Promise.all([fetch('data/achadinhos.json?'+Date.now()).then(r=>r.json()),fetch('data/config.json?'+Date.now()).then(r=>r.json()).catch(()=>({}))]).then(([D,C])=>{
   const A=D.achadinhos||[],NICHOS=C.nichos||[],SAZ=(C.sazonais||[]).find(ativo);
   const todos=[];A.forEach(a=>a.itens.forEach(it=>{if(!todos.some(t=>t.link===it.link))todos.push(it)}));
-  const doNicho=s=>todos.filter(t=>t.nicho===s).sort((a,b)=>norm(a.nome).localeCompare(norm(b.nome)));
+  const doNicho=s=>todos.filter(t=>t.nicho===s).sort((a,b)=>(a.ordem&&b.ordem)?a.ordem-b.ordem:norm(a.nome).localeCompare(norm(b.nome)));
   if(Q.has('n')){                                   // ---- tela de um nicho: todos os produtos, A-Z, com busca
     const s=Q.get('n'),n=[...NICHOS,...(C.sazonais||[])].find(x=>x.slug===s)||{titulo:s};
     sub.textContent=n.titulo;app.append(el('<a class="voltar" href="?nichos">← Todos os nichos</a>'));
