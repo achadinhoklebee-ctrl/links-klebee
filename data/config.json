@@ -59,6 +59,12 @@
    "titulo": "Black Friday",
    "inicio": "11-20",
    "fim": "11-30"
+  },
+  {
+   "slug": "vestidos",
+   "titulo": "Vestidos de Réveillon",
+   "inicio": "12-08",
+   "fim": "01-05"
   }
  ],
  "cupons": [

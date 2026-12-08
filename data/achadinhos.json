@@ -2105,6 +2105,138 @@
      "itemId": "6"
     }
    ]
+  },
+  {
+   "id": "ach-vestidos",
+   "titulo": "Vestidos de Réveillon",
+   "itens": [
+    {
+     "nome": "Vestido Um Ombro Só",
+     "link": "https://s.shopee.com.br/7fbzQiEdv7",
+     "imagem": "capas/vest-1.jpg",
+     "nicho": "vestidos",
+     "itemId": "vest1"
+    },
+    {
+     "nome": "Vestido Tule Branco",
+     "link": "https://s.shopee.com.br/4B27JdRXZJ",
+     "imagem": "capas/vest-4.jpg",
+     "nicho": "vestidos",
+     "itemId": "vest4"
+    },
+    {
+     "nome": "Vestido Midi Nula",
+     "link": "https://s.shopee.com.br/1Lhvw3GPIm",
+     "imagem": "capas/vest-3.jpg",
+     "nicho": "vestidos",
+     "itemId": "vest3"
+    },
+    {
+     "nome": "Vestido Ombro Único",
+     "link": "https://s.shopee.com.br/4VexiU2gN1",
+     "imagem": "capas/vest-5.jpg",
+     "nicho": "vestidos",
+     "itemId": "vest5"
+    },
+    {
+     "nome": "Vestido Tecido Sensorial",
+     "link": "https://s.shopee.com.br/7pvPhDeuBI",
+     "imagem": "capas/vest-7.jpg",
+     "nicho": "vestidos",
+     "itemId": "vest7"
+    },
+    {
+     "nome": "Vestido Longo Luxo",
+     "link": "https://s.shopee.com.br/AUwAqUs1OO",
+     "imagem": "capas/vest-2.jpg",
+     "nicho": "vestidos",
+     "itemId": "vest2"
+    },
+    {
+     "nome": "Vestido Midi Luxo",
+     "link": "https://s.shopee.com.br/4Vexko5d4s",
+     "imagem": "capas/vest-13.jpg",
+     "nicho": "vestidos",
+     "itemId": "vest13"
+    },
+    {
+     "nome": "Vestido Escama Tricot",
+     "link": "https://s.shopee.com.br/1155Z1HgeI",
+     "imagem": "capas/vest-8.jpg",
+     "nicho": "vestidos",
+     "itemId": "vest8"
+    },
+    {
+     "nome": "Vestido com Renda",
+     "link": "https://s.shopee.com.br/7VIZK59PW5",
+     "imagem": "capas/vest-12.jpg",
+     "nicho": "vestidos",
+     "itemId": "vest12"
+    },
+    {
+     "nome": "Vestido Paetê Glamour",
+     "link": "https://s.shopee.com.br/3VmQa5hVEr",
+     "imagem": "capas/vest-17.jpg",
+     "nicho": "vestidos",
+     "itemId": "vest17"
+    },
+    {
+     "nome": "Vestido Paetê Brilho",
+     "link": "https://s.shopee.com.br/7fbzVoaegE",
+     "imagem": "capas/vest-10.jpg",
+     "nicho": "vestidos",
+     "itemId": "vest10"
+    },
+    {
+     "nome": "Vestido Moda Verão",
+     "link": "https://s.shopee.com.br/30q9yMLkCL",
+     "imagem": "capas/vest-14.jpg",
+     "nicho": "vestidos",
+     "itemId": "vest14"
+    },
+    {
+     "nome": "Vestido Borboleta",
+     "link": "https://s.shopee.com.br/8pnwwAtviS",
+     "imagem": "capas/vest-18.jpg",
+     "nicho": "vestidos",
+     "itemId": "vest18"
+    },
+    {
+     "nome": "Vestido Longo Plissado",
+     "link": "https://s.shopee.com.br/1155bDBYj7",
+     "imagem": "capas/vest-16.jpg",
+     "nicho": "vestidos",
+     "itemId": "vest16"
+    },
+    {
+     "nome": "Vestido Modelador Dubai",
+     "link": "https://s.shopee.com.br/7AfiwHhPqL",
+     "imagem": "capas/vest-15.jpg",
+     "nicho": "vestidos",
+     "itemId": "vest15"
+    },
+    {
+     "nome": "Vestido de Franja",
+     "link": "https://s.shopee.com.br/4LLXXQgTH8",
+     "imagem": "capas/vest-9.jpg",
+     "nicho": "vestidos",
+     "itemId": "vest9"
+    },
+    {
+     "nome": "Vestido Lurex Brilho",
+     "link": "https://s.shopee.com.br/2BH2wRvoyM",
+     "imagem": "capas/vest-6.jpg",
+     "nicho": "vestidos",
+     "itemId": "vest6"
+    },
+    {
+     "nome": "Vestido Cetim Longo",
+     "link": "https://s.shopee.com.br/gSFBFTEKO",
+     "imagem": "capas/vest-11.jpg",
+     "nicho": "vestidos",
+     "itemId": "vest11"
+    }
+   ]
   }
  ]
 }
