@@ -2522,6 +2522,146 @@
     }
    ],
    "postado": "2026-12-08T21:10-03:00"
+  },
+  {
+   "id": "ach-bel3",
+   "titulo": "3 achados de beleza: cabelo, pele e perfume",
+   "postado": "2026-12-10T18:30-03:00",
+   "itens": [
+    {
+     "nome": "Elseve Collagen Lifter Leave-in",
+     "link": "https://s.shopee.com.br/8VB5QjBoQH",
+     "imagem": "capas/ach-bel3-1.jpg",
+     "nicho": "beleza",
+     "itemId": "ach-bel3-1"
+    },
+    {
+     "nome": "L'Oréal Solar Expertise FPS 70 Cor 2.0",
+     "link": "https://s.shopee.com.br/4LLWT4WUE4",
+     "imagem": "capas/ach-bel3-2.jpg",
+     "nicho": "beleza",
+     "itemId": "ach-bel3-2"
+    },
+    {
+     "nome": "Perfume Lescent Nº 2 Delicate Londres",
+     "link": "https://s.shopee.com.br/20xbgmfMxy",
+     "imagem": "capas/ach-bel3-3.jpg",
+     "nicho": "beleza",
+     "itemId": "ach-bel3-3"
+    }
+   ]
+  },
+  {
+   "id": "ach-bel4",
+   "titulo": "3 achados de beleza: cílios, pele e body splash",
+   "postado": "2026-12-11T18:30-03:00",
+   "itens": [
+    {
+     "nome": "Máscara de Cílios Colossal Maybelline",
+     "link": "https://s.shopee.com.br/6fjOI23tj0",
+     "imagem": "capas/ach-bel4-1.jpg",
+     "nicho": "beleza",
+     "itemId": "ach-bel4-1"
+    },
+    {
+     "nome": "CELIMAX Pore+Dark Spot Brightening Cream",
+     "link": "https://s.shopee.com.br/9AQksL0gbV",
+     "imagem": "capas/ach-bel4-2.jpg",
+     "nicho": "beleza",
+     "itemId": "ach-bel4-2"
+    },
+    {
+     "nome": "Body Splash Ayra 100ml",
+     "link": "https://s.shopee.com.br/qlcx1WPVe",
+     "imagem": "capas/ach-bel4-3.jpg",
+     "nicho": "beleza",
+     "itemId": "ach-bel4-3"
+    }
+   ]
+  },
+  {
+   "id": "ach-bel5",
+   "titulo": "3 kits Xêrosa pra presentear",
+   "postado": "2026-12-12T18:30-03:00",
+   "itens": [
+    {
+     "nome": "Kit Xêrosa Ícones Body Splashes Paradoxo Floral e Pérola Chic 175ml",
+     "link": "https://s.shopee.com.br/7AfnPcMcuV",
+     "imagem": "capas/ach-bel5-1.jpg",
+     "nicho": "beleza",
+     "itemId": "ach-bel5-1"
+    },
+    {
+     "nome": "Kit Xêrosa Minha Era Body Splashes Estrela Cósmica e Musa Doce 200ml",
+     "link": "https://s.shopee.com.br/7pvUCzKRKv",
+     "imagem": "capas/ach-bel5-2.jpg",
+     "nicho": "beleza",
+     "itemId": "ach-bel5-2"
+    },
+    {
+     "nome": "Kit Xêrosa Mini Body Splashes Beleza Fatal, Miss Radiante e Viva La Vida 100ml",
+     "link": "https://s.shopee.com.br/1gKqrPnyVh",
+     "imagem": "capas/ach-bel5-3.jpg",
+     "nicho": "beleza",
+     "itemId": "ach-bel5-3"
+    }
+   ]
+  },
+  {
+   "id": "ach-bel6",
+   "titulo": "3 achados de beleza do dia a dia",
+   "postado": "2026-12-14T18:30-03:00",
+   "itens": [
+    {
+     "nome": "Desodorante Pedra de Cristal Hi Cool 60g",
+     "link": "https://s.shopee.com.br/AAJI4B5kNd",
+     "imagem": "capas/ach-bel6-1.jpg",
+     "nicho": "beleza",
+     "itemId": "ach-bel6-1"
+    },
+    {
+     "nome": "Caneta Depiladora Feminina Elétrica Indolor",
+     "link": "https://s.shopee.com.br/AUveGQ0nf9",
+     "imagem": "capas/ach-bel6-2.jpg",
+     "nicho": "beleza",
+     "itemId": "ach-bel6-2"
+    },
+    {
+     "nome": "Escova Secadora Alisador Elétrica 3 em 1",
+     "link": "https://s.shopee.com.br/3LTATRSsM9",
+     "imagem": "capas/ach-bel6-3.jpg",
+     "nicho": "beleza",
+     "itemId": "ach-bel6-3"
+    }
+   ]
+  },
+  {
+   "id": "ach-bel7",
+   "titulo": "3 achados de beleza: body splash, cabelo e cachos",
+   "postado": "2026-12-15T18:30-03:00",
+   "itens": [
+    {
+     "nome": "Body Splash Barbour's My Sweet Delight 200ml",
+     "link": "https://s.shopee.com.br/8fUTJk0sY1",
+     "imagem": "capas/ach-bel7-1.jpg",
+     "nicho": "beleza",
+     "itemId": "ach-bel7-1"
+    },
+    {
+     "nome": "Marroquina Liss Valyente com óleo de argan",
+     "link": "https://s.shopee.com.br/7Kz5WqwYst",
+     "imagem": "capas/ach-bel7-2.jpg",
+     "nicho": "beleza",
+     "itemId": "ach-bel7-2"
+    },
+    {
+     "nome": "Rolo Modelador de Cachos sem calor",
+     "link": "https://s.shopee.com.br/60TdA7htZl",
+     "imagem": "capas/ach-bel7-3.jpg",
+     "nicho": "beleza",
+     "itemId": "ach-bel7-3"
+    }
+   ]
   }
  ]
 }
