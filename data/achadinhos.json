@@ -2760,6 +2760,34 @@
      "itemId": "ach-bel8-3"
     }
    ]
+  },
+  {
+   "id": "ach-nat17",
+   "titulo": "Natura na Shopee: corretivo, refil Ekos e body splash",
+   "postado": "2026-12-17T18:30-03:00",
+   "itens": [
+    {
+     "nome": "Corretivo Natura Una",
+     "link": "https://s.shopee.com.br/3B9ndNjLB1",
+     "imagem": "capas/ach-nat17-1.jpg",
+     "nicho": "beleza",
+     "itemId": "ach-nat17-1"
+    },
+    {
+     "nome": "Refil Ekos Castanha Polpa Hidratante",
+     "link": "https://s.shopee.com.br/20xqFEsFXn",
+     "imagem": "capas/ach-nat17-2.jpg",
+     "nicho": "beleza",
+     "itemId": "ach-nat17-2"
+    },
+    {
+     "nome": "Body Splash Tododia Noz Pecã e Cacau",
+     "link": "https://s.shopee.com.br/2Vu6q9pvyU",
+     "imagem": "capas/ach-nat17-3.jpg",
+     "nicho": "beleza",
+     "itemId": "ach-nat17-3"
+    }
+   ]
   }
  ]
 }
