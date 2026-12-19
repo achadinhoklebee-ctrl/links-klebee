@@ -52,7 +52,9 @@ function itemHTML(it,i){const th=it.imagem?`<img class="th" loading="lazy" refer
 function lista(its,alvo){its.forEach((it,i)=>{const x=el(itemHTML(it,i));x.querySelector('span').textContent=it.nome;alvo.append(x)})}
 Promise.all([fetch('data/achadinhos.json?'+Date.now()).then(r=>r.json()),fetch('data/config.json?'+Date.now()).then(r=>r.json()).catch(()=>({}))]).then(([D,C])=>{
   const A=D.achadinhos||[],NICHOS=C.nichos||[],SAZ=(C.sazonais||[]).find(ativo);
-  const todos=[];A.forEach(a=>a.itens.forEach(it=>{if(!todos.some(t=>t.link===it.link))todos.push(it)}));
+  const chaves=it=>[it.link,/^\d{7,}$/.test(it.itemId||'')?'i'+it.itemId:null].filter(Boolean);   // mesmo produto = mesmo link OU mesmo itemId
+  const todos=[];A.forEach(a=>a.itens.forEach(it=>{const k=chaves(it);const j=todos.findIndex(t=>chaves(t).some(x=>k.includes(x)));
+    if(j<0)todos.push(it);else if(!todos[j].imagem&&it.imagem)todos[j]=it}));
   const doNicho=s=>todos.filter(t=>t.nicho===s).sort((a,b)=>(a.ordem&&b.ordem)?a.ordem-b.ordem:norm(a.nome).localeCompare(norm(b.nome)));
   if(Q.has('n')){                                   // ---- tela de um nicho: todos os produtos, A-Z, com busca
     const s=Q.get('n'),n=[...NICHOS,...(C.sazonais||[])].find(x=>x.slug===s)||{titulo:s};
@@ -77,7 +79,7 @@ Promise.all([fetch('data/achadinhos.json?'+Date.now()).then(r=>r.json()),fetch('
     const rec=A.filter(a=>a.postado).sort((x,y)=>y.postado.localeCompare(x.postado));
     if(rec.length){
       const hojeStr=new Date().toLocaleDateString('sv'),vis=[];
-      rec.forEach(a=>a.itens.forEach(it=>{if(vis.length<10&&!vis.some(v=>v.it.link===it.link))vis.push({it,hoje:a.postado.slice(0,10)===hojeStr})}));
+      rec.forEach(a=>a.itens.forEach(it=>{if(vis.length<10&&!vis.some(v=>chaves(v.it).some(x=>chaves(it).includes(x))))vis.push({it,hoje:a.postado.slice(0,10)===hojeStr})}));
       const h=vis.filter(v=>v.hoje).map(v=>v.it),o=vis.filter(v=>!v.hoje).map(v=>v.it);
       sub.textContent='Toque no produto do vídeo que você viu';
       if(h.length){app.append(el('<h2>🔥 Postados hoje</h2>'));lista(h,app)}
