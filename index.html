@@ -76,10 +76,10 @@ Promise.all([fetch('data/achadinhos.json?'+Date.now()).then(r=>r.json()),fetch('
     return}
   if(!A.length){document.getElementById('vazio').hidden=false;return}
   if(!Q.has('a')){                                   // ---- início: o que foi postado hoje / recentemente
-    const rec=A.filter(a=>a.postado).sort((x,y)=>y.postado.localeCompare(x.postado));
+    const rec=A.filter(a=>/^ach-/.test(a.id)&&a.postado).sort((x,y)=>y.postado.localeCompare(x.postado)).slice(0,2);   // 21/12: início = só os 2 últimos achadinhos; o resto fica em Veja outros produtos (nichos)
     if(rec.length){
       const hojeStr=new Date().toLocaleDateString('sv'),vis=[];
-      rec.forEach(a=>a.itens.forEach(it=>{if(vis.length<10&&!vis.some(v=>chaves(v.it).some(x=>chaves(it).includes(x))))vis.push({it,hoje:a.postado.slice(0,10)===hojeStr})}));
+      rec.forEach(a=>a.itens.forEach(it=>{if(!vis.some(v=>chaves(v.it).some(x=>chaves(it).includes(x))))vis.push({it,hoje:a.postado.slice(0,10)===hojeStr})}));
       const h=vis.filter(v=>v.hoje).map(v=>v.it),o=vis.filter(v=>!v.hoje).map(v=>v.it);
       sub.textContent='Toque no produto do vídeo que você viu';
       if(h.length){app.append(el('<h2>🔥 Postados hoje</h2>'));lista(h,app)}
