@@ -404,7 +404,7 @@
      "itemId": "0"
     }
    ],
-   "postado": "2026-12-10T12:40-03:00"
+   "postado": "2026-12-25T12:39-03:00"
   },
   {
    "id": "avulso-bel3-solar",
@@ -2971,6 +2971,33 @@
     }
    ]
   },
-  {"id": "ach-trio22", "titulo": "3 baratinhos que parecem de loja chique", "postado": "2026-12-24T10:31-03:00", "itens": [{"nome": "Massageador Facial Dourado", "link": "https://s.shopee.com.br/5fqOVXNfSf", "imagem": "capas/ach-trio22-1.jpg", "nicho": "beleza", "itemId": "ach-trio22-1"}, {"nome": "Elseve Collagen Lifter Leave-in", "link": "https://s.shopee.com.br/8VB5QjBoQH", "imagem": "capas/ach-trio22-2.jpg", "nicho": "beleza", "itemId": "ach-bel3-1"}, {"nome": "Corretivo Ruby Kisses", "link": "https://s.shopee.com.br/4fyMrgZcLj", "imagem": "capas/ach-trio22-3.jpg", "nicho": "beleza", "itemId": "ach-bel8-1"}]}
-]
+  {
+   "id": "ach-trio22",
+   "titulo": "3 baratinhos que parecem de loja chique",
+   "postado": "2026-12-24T10:31-03:00",
+   "itens": [
+    {
+     "nome": "Massageador Facial Dourado",
+     "link": "https://s.shopee.com.br/5fqOVXNfSf",
+     "imagem": "capas/ach-trio22-1.jpg",
+     "nicho": "beleza",
+     "itemId": "ach-trio22-1"
+    },
+    {
+     "nome": "Elseve Collagen Lifter Leave-in",
+     "link": "https://s.shopee.com.br/8VB5QjBoQH",
+     "imagem": "capas/ach-trio22-2.jpg",
+     "nicho": "beleza",
+     "itemId": "ach-bel3-1"
+    },
+    {
+     "nome": "Corretivo Ruby Kisses",
+     "link": "https://s.shopee.com.br/4fyMrgZcLj",
+     "imagem": "capas/ach-trio22-3.jpg",
+     "nicho": "beleza",
+     "itemId": "ach-bel8-1"
+    }
+   ]
+  }
+ ]
 }
